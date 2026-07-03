@@ -1,0 +1,9 @@
+unsloth
+torch
+transformers
+trl
+peft
+accelerate
+bitsandbytes
+xformers
+datasets
